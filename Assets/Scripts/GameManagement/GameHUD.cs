@@ -65,7 +65,7 @@ public sealed class GameHUD : MonoBehaviour
         loadButton.interactable = game.CanLoadManualSave;
         status.text = string.IsNullOrEmpty(game.Feedback)
             ? (game.HasSwitchPads ? "A/B csak a türkiz kapcsolókon · Keresztezés ≠ csomópont · H: tipp · "
-                : "Billentyűjel / kattintás / nyilak: mozgás · Space: A/B · H: tipp · ") + game.SaveFeedback
+                : "WASD / nyilak / D-Pad / Joystick / Kattintás : mozgás · Space/A/B: nézőpontváltás · H/X/Y: tipp · ") + game.SaveFeedback
             : game.Feedback;
     }
 }

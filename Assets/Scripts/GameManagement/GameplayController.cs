@@ -128,7 +128,7 @@ public sealed class GameplayController : MonoBehaviour
         if (!IsReady || IsInputBlocked || IsMoving || HasWon) return;
         string target = board.DirectionalTarget(session.Platform, direction);
         if (target != null) RequestMove(target);
-        else Feedback = "Ebben az irányban nincs nyitott út. Space: A/B · A cél a felirat szerinti billentyűvel is kiválasztható.";
+        else Feedback = "Ebben az irányban nincs nyitott út. Space/A/B: nézőpontváltás · A cél a felirat szerinti billentyűvel is kiválasztható.";
     }
 
     public void SelectScreenPosition(Vector2 screen)
